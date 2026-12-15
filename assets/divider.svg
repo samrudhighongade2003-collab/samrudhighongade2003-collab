@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 36" width="800" height="36" role="img" aria-label="Cute pastel star and heart divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBE7FF" stop-opacity="0" />
+      <stop offset="20%" stop-color="#A6D4FF" />
+      <stop offset="50%" stop-color="#D4B8FF" />
+      <stop offset="80%" stop-color="#FFB8DC" />
+      <stop offset="100%" stop-color="#FFD8EC" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.55; transform: scale(0.88); }
+      50% { opacity: 1; transform: scale(1.14); }
+    }
+    .s1 { transform-origin: 360px 18px; animation: pulse 2.4s ease-in-out infinite; }
+    .h0 { transform-origin: 400px 18px; animation: pulse 2.2s ease-in-out infinite 0.4s; }
+    .s2 { transform-origin: 440px 18px; animation: pulse 2.4s ease-in-out infinite 0.8s; }
+  </style>
+  <line x1="40" y1="18" x2="338" y2="18" stroke="url(#divLine)" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" />
+  <line x1="462" y1="18" x2="760" y2="18" stroke="url(#divLine)" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" />
+
+  <path class="s1" d="M360 8 L362.5 15.5 L370 18 L362.5 20.5 L360 28 L357.5 20.5 L350 18 L357.5 15.5 Z" fill="#89C4FF" />
+  <path class="h0" d="M391 15 C391 10.5 397 9 400 13.2 C403 9 409 10.5 409 15 C409 20.5 400 26 400 26 C400 26 391 20.5 391 15 Z" fill="#FF9AC7" />
+  <path class="s2" d="M440 8 L442.5 15.5 L450 18 L442.5 20.5 L440 28 L437.5 20.5 L430 18 L437.5 15.5 Z" fill="#C4A1FF" />
+</svg>

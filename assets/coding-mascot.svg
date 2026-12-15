@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280" role="img" aria-label="Cute kawaii cat coding on a pastel laptop">
+  <defs>
+    <linearGradient id="bgBubble" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E1F1FF" />
+      <stop offset="55%" stop-color="#EFE7FF" />
+      <stop offset="100%" stop-color="#FFE4F2" />
+    </linearGradient>
+    <linearGradient id="laptopLid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BD0FF" />
+      <stop offset="100%" stop-color="#C8B6FF" />
+    </linearGradient>
+    <filter id="cardDrop" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#8A99CC" flood-opacity="0.18" />
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes pawTapL {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes pawTapR {
+      0%, 100% { transform: translateY(-4px); }
+      50% { transform: translateY(0px); }
+    }
+    @keyframes catBlink {
+      0%, 45%, 49%, 100% { transform: scaleY(1); }
+      47% { transform: scaleY(0.1); }
+    }
+    @keyframes steamRise {
+      0% { opacity: 0; transform: translateY(6px); }
+      40% { opacity: 0.85; }
+      100% { opacity: 0; transform: translateY(-14px); }
+    }
+    @keyframes codeFloat {
+      0%, 100% { transform: translateY(0px) rotate(-3deg); }
+      50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    @keyframes sparklePop {
+      0%, 100% { opacity: 0.35; transform: scale(0.75); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+
+    .cat-head { animation: bob 2.8s ease-in-out infinite; }
+    .paw-l { animation: pawTapL 0.65s ease-in-out infinite; }
+    .paw-r { animation: pawTapR 0.65s ease-in-out infinite; }
+    .cat-eye-l { transform-origin: 121px 118px; animation: catBlink 4.2s ease-in-out infinite; }
+    .cat-eye-r { transform-origin: 159px 118px; animation: catBlink 4.2s ease-in-out infinite; }
+    .steam-1 { animation: steamRise 2.4s ease-in-out infinite; }
+    .steam-2 { animation: steamRise 2.4s ease-in-out infinite 0.9s; }
+    .bubble-code { animation: codeFloat 3.6s ease-in-out infinite; transform-origin: 64px 66px; }
+    .bubble-heart { animation: codeFloat 3.2s ease-in-out infinite 0.8s; transform-origin: 218px 68px; }
+    .sparkle-a { transform-origin: 48px 140px; animation: sparklePop 2.5s ease-in-out infinite; }
+    .sparkle-b { transform-origin: 236px 132px; animation: sparklePop 2.9s ease-in-out infinite 0.7s; }
+  </style>
+
+  <!-- Soft pastel rounded backdrop -->
+  <rect x="12" y="12" width="256" height="256" rx="44" fill="url(#bgBubble)" stroke="#FFFFFF" stroke-width="4" filter="url(#cardDrop)" />
+
+  <!-- Decorative sparkles -->
+  <path class="sparkle-a" d="M48 130 L50.5 137.5 L58 140 L50.5 142.5 L48 150 L45.5 142.5 L38 140 L45.5 137.5 Z" fill="#FFF4A3" />
+  <path class="sparkle-b" d="M236 123 L238 130 L245 132 L238 134 L236 141 L234 134 L227 132 L234 130 Z" fill="#FFFFFF" />
+
+  <!-- Floating code speech bubble -->
+  <g class="bubble-code">
+    <rect x="34" y="44" width="60" height="34" rx="14" fill="#FFFFFF" stroke="#B6D7FF" stroke-width="2.5" />
+    <text x="64" y="66" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#6387C7">&lt;/&gt;</text>
+  </g>
+
+  <!-- Floating heart speech bubble -->
+  <g class="bubble-heart">
+    <rect x="194" y="46" width="50" height="34" rx="14" fill="#FFFFFF" stroke="#FFC4E1" stroke-width="2.5" />
+    <path d="M212 61 C212 57 217 56 219 59.5 C221 56 226 57 226 61 C226 65.5 219 70 219 70 C219 70 212 65.5 212 61 Z" fill="#FF8EC7" />
+  </g>
+
+  <!-- Cute Desk Surface -->
+  <rect x="32" y="214" width="216" height="16" rx="8" fill="#FFFFFF" stroke="#C5D4F2" stroke-width="2.5" />
+
+  <!-- Cute Kawaii Cat behind desk -->
+  <g class="cat-head">
+    <!-- Left cat ear -->
+    <path d="M98 100 L92 66 Q114 74 126 86 Z" fill="#FFFFFF" stroke="#A9BCE6" stroke-width="3" stroke-linejoin="round" />
+    <path d="M100 94 L97 74 Q110 79 118 87 Z" fill="#FFD1E8" />
+    <!-- Right cat ear -->
+    <path d="M182 100 L188 66 Q166 74 154 86 Z" fill="#FFFFFF" stroke="#A9BCE6" stroke-width="3" stroke-linejoin="round" />
+    <path d="M180 94 L183 74 Q170 79 162 87 Z" fill="#FFD1E8" />
+
+    <!-- Pastel blue headphones band -->
+    <path d="M88 122 C88 74 192 74 192 122" fill="none" stroke="#85C2FF" stroke-width="7" stroke-linecap="round" />
+    <rect x="81" y="108" width="14" height="28" rx="7" fill="#A6D4FF" stroke="#6FA9E8" stroke-width="2.5" />
+    <rect x="185" y="108" width="14" height="28" rx="7" fill="#A6D4FF" stroke="#6FA9E8" stroke-width="2.5" />
+
+    <!-- Round head -->
+    <ellipse cx="140" cy="122" rx="48" ry="40" fill="#FFFFFF" stroke="#A9BCE6" stroke-width="3" />
+
+    <!-- Cute rosy cheeks -->
+    <ellipse cx="107" cy="129" rx="9" ry="5.5" fill="#FFB8DA" opacity="0.72" />
+    <ellipse cx="173" cy="129" rx="9" ry="5.5" fill="#FFB8DA" opacity="0.72" />
+
+    <!-- Eyes -->
+    <g class="cat-eye-l">
+      <circle cx="121" cy="118" r="6" fill="#464E70" />
+      <circle cx="119" cy="116" r="2.1" fill="#FFFFFF" />
+    </g>
+    <g class="cat-eye-r">
+      <circle cx="159" cy="118" r="6" fill="#464E70" />
+      <circle cx="157" cy="116" r="2.1" fill="#FFFFFF" />
+    </g>
+
+    <!-- Cat nose & happy mouth -->
+    <polygon points="140,123 136,127 144,127" fill="#FF9AC7" />
+    <path d="M132 131 Q136 136 140 131 Q144 136 148 131" fill="none" stroke="#464E70" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Whiskers -->
+    <path d="M98 122 L84 120 M98 128 L85 130" stroke="#A9BCE6" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M182 122 L196 120 M182 128 L195 130" stroke="#A9BCE6" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Tapping little paws -->
+  <ellipse class="paw-l" cx="106" cy="176" rx="13" ry="10" fill="#FFFFFF" stroke="#A9BCE6" stroke-width="2.8" />
+  <ellipse class="paw-r" cx="174" cy="176" rx="13" ry="10" fill="#FFFFFF" stroke="#A9BCE6" stroke-width="2.8" />
+
+  <!-- Cute Pastel Laptop -->
+  <g>
+    <!-- Laptop back lid -->
+    <rect x="86" y="156" width="108" height="58" rx="12" fill="url(#laptopLid)" stroke="#FFFFFF" stroke-width="3" />
+    <!-- Cute white cloud sticker on laptop -->
+    <ellipse cx="140" cy="186" rx="16" ry="9" fill="#FFFFFF" opacity="0.92" />
+    <circle cx="132" cy="181" r="8" fill="#FFFFFF" opacity="0.92" />
+    <circle cx="144" cy="179" r="9.5" fill="#FFFFFF" opacity="0.92" />
+    <circle cx="151" cy="184" r="6.5" fill="#FFFFFF" opacity="0.92" />
+    <!-- Laptop base -->
+    <rect x="74" y="207" width="132" height="9" rx="4.5" fill="#D5E8FF" stroke="#8EBDF0" stroke-width="2" />
+  </g>
+
+  <!-- Steamy cute coffee/tea mug on right -->
+  <g transform="translate(206, 178)">
+    <path class="steam-1" d="M8 -4 Q5 -10 9 -15" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <path class="steam-2" d="M16 -2 Q13 -9 17 -14" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M24 10 C32 10 32 24 24 24" fill="none" stroke="#FFB2D8" stroke-width="3.2" stroke-linecap="round" />
+    <rect x="0" y="4" width="26" height="32" rx="7" fill="#FFD6EC" stroke="#F49EC8" stroke-width="2.4" />
+    <circle cx="9" cy="19" r="1.8" fill="#5A4E6E" />
+    <circle cx="17" cy="19" r="1.8" fill="#5A4E6E" />
+    <path d="M11 22 Q13 24.5 15 22" fill="none" stroke="#5A4E6E" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <!-- Tiny pastel potted plant on left -->
+  <g transform="translate(46, 180)">
+    <ellipse cx="11" cy="10" rx="5.5" ry="10" transform="rotate(-22 11 10)" fill="#9CE5C4" stroke="#6AC49D" stroke-width="2" />
+    <ellipse cx="20" cy="9" rx="5.5" ry="10" transform="rotate(20 20 9)" fill="#B5EED5" stroke="#6AC49D" stroke-width="2" />
+    <path d="M5 17 L26 17 L23 34 L8 34 Z" fill="#FFE0B5" stroke="#E5B77B" stroke-width="2.2" stroke-linejoin="round" />
+  </g>
+</svg>
